@@ -1,1 +1,19 @@
-{}
+{
+  // Copilot and AI features off for this project
+  "chat.disableAIFeatures": true,
+  "github.copilot.enable": {
+    "*": false
+  },
+  "github.copilot.editor.enableAutoCompletions": false,
+  "github.copilot.nextEditSuggestions.enabled": false,
+  "editor.inlineSuggest.enabled": false,
+
+  // No accessibility sounds (completion, error, chat cues)
+  "editor.accessibilitySupport": "off",
+  "accessibility.signalOptions.volume": 0,
+
+  // Run button (Code Runner): full path because VS Code's PATH lacks Homebrew/mise
+  "code-runner.executorMap": {
+    "typescript": "/opt/homebrew/bin/bun"
+  }
+}
